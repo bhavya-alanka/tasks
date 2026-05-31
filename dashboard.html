@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ApexPlanet Dashboard</title>
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- CSS FILE -->
+<link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+
+    <div class="left-nav">
+      <div class="menu-btn" id="menuBtn">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+      <div class="logo">ApexPlanet</div>
+    </div>
+
+    <div class="right-nav">
+
+      <div class="theme-toggle">
+        <i class="fa-solid fa-moon"></i>
+      </div>
+
+      <div class="profile-section">
+        <i class="fa-solid fa-user"></i>
+        <span>Candidate</span>
+        <i class="fa-solid fa-caret-down"></i>
+      </div>
+
+    </div>
+
+  </header>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="profile-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Profile" />
+      <h3>Member</h3>
+      <p>Web Development Intern</p>
+    </div>
+
+    <div class="sidebar-menu">
+
+      <a href="#" class="menu-title active">
+        <i class="fa-solid fa-house"></i>
+        <span>Dashboard</span>
+      </a>
+
+      <a href="#" class="menu-title">
+        <i class="fa-solid fa-user"></i>
+        <span>Profile <a href="profile.html"></a></span>
+      </a>
+
+      <a href="#" class="menu-title">
+        <i class="fa-solid fa-list-check"></i>
+        <span>Manage Tasks</span>
+      </a>
+
+      <a href="#" class="menu-title">
+        <i class="fa-solid fa-chart-line"></i>
+        <span>Progress</span>
+      </a>
+
+      <a href="#" class="menu-title">
+        <i class="fa-solid fa-comments"></i>
+        <span>Feedback <a href="feedback.html"></a></span>
+      </a>
+
+      <a href="#" class="menu-title">
+        <i class="fa-solid fa-book"></i>
+        <span>Courses</span>
+      </a>
+
+      <a href="#" class="menu-title">
+        <i class="fa-solid fa-circle-question"></i>
+        <span>Help & Support <a href="help-support.html"></a></span>
+      </a>
+
+      <a href="#" class="menu-title logout">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        <span>Logout</span>
+      </a>
+
+    </div>
+
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <div class="top-content">
+      <div>
+        <h1>Intern Dashboard</h1>
+        <p class="breadcrumb">Home / Dashboard</p>
+      </div>
+
+      <button class="primary-btn">
+        <i class="fa-solid fa-plus"></i>
+        New Task
+      </button>
+    </div>
+
+    <!-- WELCOME SECTION -->
+    <section class="welcome-box">
+      <div>
+        <h2>Welcome Back, Member </h2>
+        <p>Track your internship tasks, progress, and performance here.</p>
+      </div>
+    </section>
+
+    <!-- STATS CARDS -->
+    <section class="stats-container">
+
+      <div class="stats-card">
+        <div class="stats-icon purple">
+          <i class="fa-solid fa-list-check"></i>
+        </div>
+        <h2></h2>
+        <p>Completed Tasks</p>
+      </div>
+
+      <div class="stats-card">
+        <div class="stats-icon orange">
+          <i class="fa-solid fa-clock"></i>
+        </div>
+        <h2></h2>
+        <p>Pending Tasks</p>
+      </div>
+
+      <div class="stats-card">
+        <div class="stats-icon green">
+          <i class="fa-solid fa-chart-line"></i>
+        </div>
+        <h2></h2>
+        <p>Performance</p>
+      </div>
+
+      <div class="stats-card">
+        <div class="stats-icon blue">
+          <i class="fa-solid fa-award"></i>
+        </div>
+        <h2></h2>
+        <p>Certificates</p>
+      </div>
+
+    </section>
+
+    <!-- CARDS SECTION -->
+    <section class="cards-grid">
+
+      <div class="card">
+        <div class="card-header red">
+          📢 Important Notices
+        </div>
+
+        <div class="card-body">
+          <p><strong>Web Development Internship</strong></p>
+          <p>Start Date: 1, 11, 21</p>
+
+          <br>
+
+          <p><strong>App Development Internship</strong></p>
+          <p>Start Date: 1, 11, 21</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header dark">
+          💡 Daily Tip
+        </div>
+
+        <div class="card-body">
+          Add this internship to your LinkedIn profile under the experience section and showcase your skills professionally.
+        </div>
+      </div>
+
+    </section>
+
+    <!-- TABLE -->
+    <section class="table-section">
+
+      <div class="table-header">
+        Recent Tasks
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Task</th>
+            <th>Status</th>
+            <th>Deadline</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Dashboard UI Design</td>
+            <td><span class="status completed">Completed</span></td>
+            <td>25 May 2026</td>
+          </tr>
+
+          <tr>
+            <td>Responsive Layout</td>
+            <td><span class="status pending">Pending</span></td>
+            <td>28 May 2026</td>
+          </tr>
+
+          <tr>
+            <td>Dark Mode Feature</td>
+            <td><span class="status progress">In Progress</span></td>
+            <td>30 May 2026</td>
+          </tr>
+        </tbody>
+      </table>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Powered By ApexPlanet Software Pvt Ltd</p>
+    <p>© 2026 All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
